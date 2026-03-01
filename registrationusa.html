@@ -1,0 +1,50 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<link rel="stylesheet" href="regidtrationusa.css">
+<body>
+      <form id="next_trip" action="">
+        <h1>prepare your journey with me</h1>
+        <p id="description">please fill this form ,we will get in touch ASAP</p>
+        <div>
+            <label id="name_label" for="name">full name</label>
+            <input id="text_field" name="name" type="text" placeholder="your name">
+        </div>
+        <div>
+            <label id="email_label" for="">your email</label>
+            <input required id="email" type="email" name="email" placeholder="email">
+        </div>
+         <div>
+            <label id="phone_label" for="number">phone number</label>
+            <input id="phone_number" name="number" type="tel" placeholder="your phone number" >
+        </div>
+        <div>
+            <label  id="passport" for="passport">passport</label>
+            <input type="file" id="passport_one" name="passport"  placeholder="your passport ">
+        </div>
+        <div>
+            <label id="age" for="age">your age</label>
+            <input type="range" id="age_one" name="age" min="1" max="100">
+        </div>
+        <label for="cities">place to visit:</label>
+        <select name="cities" id="cities">
+            <option  value="">new york</option>
+            <option selected>washington DC</option>
+            <option value="">LA</option>
+
+        </select>
+        <div>
+            <label for="gender">male</label>
+            <input type="radio" name="gender" id="male_selection" value="male">
+        </div>
+         <div>
+            <label for="gender">female</label>
+            <input type="radio" name="gender" id="female_selection" value="female">
+        </div>
+        <input id="submitbutton" type="submit" value="submit">
+    </form>
+</body>
+</html>

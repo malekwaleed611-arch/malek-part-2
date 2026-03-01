@@ -1,0 +1,18 @@
+label{
+    display: block;
+}
+#submitbutton:hover{
+    background-color: green;
+}
+h1::first-letter{
+    color: red;
+}
+body{
+   
+    background-color: rgb(88, 88, 197);
+    justify-content: center;
+}
+form{
+    padding-left: 25px;
+    padding-right: 25px;
+}

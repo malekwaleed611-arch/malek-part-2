@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Page Title</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='registrationuk.css'>
+    <script src='main.js'></script>
+</head>
+<body>
+    <form id="next_trip" action="">
+        <h1>prepare your journey with me</h1>
+        <p id="description">please fill this form ,we will get in touch ASAP</p>
+        <div>
+            <label id="name_label" for="name">full name</label>
+            <input id="text_field" name="name" type="text" placeholder="your name">
+        </div>
+        <div>
+            <label id="email_label" for="">your email</label>
+            <input required id="email" type="email" name="email" placeholder="email">
+        </div>
+         <div>
+            <label id="phone_label" for="number">phone number</label>
+            <input id="phone_number" name="number" type="tel" placeholder="your phone number" >
+        </div>
+        <div>
+            <label  id="passport" for="passport">passport</label>
+            <input type="file" id="passport_one" name="passport"  placeholder="your passport ">
+        </div>
+        <div>
+            <label id="age" for="age">your age</label>
+            <input type="range" id="age_one" name="age" min="1" max="100">
+        </div>
+        <label for="cities">place to visit:</label>
+        <select name="cities" id="cities">
+            <option  value="">london</option>
+            <option selected>liverpool</option>
+            <option value="">brighton</option>
+
+        </select>
+        <div>
+            <label for="gender">male</label>
+            <input type="radio" name="gender" id="male_selection" value="male">
+        </div>
+         <div>
+            <label for="gender">female</label>
+            <input type="radio" name="gender" id="female_selection" value="female">
+        </div>
+        <input id="submitbutton" type="submit" value="submit">
+    </form>
+</body>
+</html>
